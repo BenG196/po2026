@@ -15,7 +15,7 @@ public class Pozycja {
     }
 
     public String getPozycja(){
-        return "Twoja pozycja to: (" + x + ", " + y + ")";
+        return "(" + x + ", " + y + ")";
     }
 
 }

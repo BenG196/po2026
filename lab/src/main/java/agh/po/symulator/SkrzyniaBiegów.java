@@ -11,7 +11,7 @@ public class SkrzyniaBiegów extends Komponent{
         this.iloscBiegow = iloscBiegow;
     }
 
-    public void zwiększeBieg(){
+    public void zwiększBieg(){
         if (aktualnyBieg < iloscBiegow){
             aktualnyBieg++;
         }
@@ -21,5 +21,10 @@ public class SkrzyniaBiegów extends Komponent{
             aktualnyBieg--;
         }
     }
+    public void wyzerujBieg(){
+        this.aktualnyBieg = 0;
+    }
+    public int getIloscBiegow(){return iloscBiegow;}
+    public int getAktualnyBieg(){return aktualnyBieg;}
 
 }
