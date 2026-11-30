@@ -1,5 +1,6 @@
 package agh.po.symulator;
 
+
 public class Silnik extends Komponent {
     private int maxObroty;
     private int obroty;
@@ -14,6 +15,11 @@ public class Silnik extends Komponent {
     }
     public void zatrzymaj(){
         this.obroty = 0;
+    }
+    public void zwiększObroty(int noweObroty){
+        if (obroty + noweObroty <= maxObroty){
+            obroty+=noweObroty;
+        }
     }
 
     public int getMaxObroty (){

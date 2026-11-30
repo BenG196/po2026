@@ -1,10 +1,12 @@
 package agh.po.symulator;
 
+
 public class Main {
     public static void main(String[] args){
         Silnik silnik = new Silnik("BMW", "Jakiś", 8000);
-        SkrzyniaBiegów skrzynia = new SkrzyniaBiegów("Byle co", "T800", 8);
         Sprzęgło sprzegło = new Sprzęgło("FajneSprzegla", "Model1");
+        SkrzyniaBiegów skrzynia = new SkrzyniaBiegów("Byle co", "T800", 8, sprzegło);
+
         Pozycja pozycja = new Pozycja(0.0,0.0);
         Samochód samochód = new Samochód(silnik, skrzynia, sprzegło, pozycja);
 
